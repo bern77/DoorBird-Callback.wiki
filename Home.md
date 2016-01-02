@@ -27,5 +27,5 @@ To configure the URL of openHAB simply edit the `WEB-INF/web.xml` file and set t
 To deploy simply copy the WAR file (in folder `target`) into openHAB's `webapps` folder.
 
 The URLs for the callback ressources are then
-* http://<openhab-ip>:<openhab-port>/doorbird-callback-1.0/motion-sensor
-* http://<openhab-ip>:<openhab-port>/doorbird-callback-1.0/door-bell
+* http://`openhab-ip`:`openhab-port`/doorbird-callback-1.0/motion-sensor
+* http://`openhab-ip`:`openhab-port`/doorbird-callback-1.0/door-bell
