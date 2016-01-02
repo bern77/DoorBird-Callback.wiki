@@ -2,6 +2,7 @@
 
 This is a simple implementation to provide web ressources to register with a [DoorBird](http://www.doorbird.com/).
 In openHAB 2 `Switch` items have to be created name `DoorBird_MotionSensor` and `DoorBird_DoorBell` to receive notifications for both motion sensor as well as door bell events registered with DoorBird.
+(see http://doorbird.com/api for more details.)
 
 The implementation uses openHAB's rest service to post an `ON` command to the above mentioned items.
 
